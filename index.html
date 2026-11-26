@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alef Pastori — Barbeiro Visagista na Barbearia Los Manos, Shopping Mestre Álvaro (Piso L2), Serra - ES. Consultoria visagista, corte personalizado e design de barba com agendamento online.">
+  <title>Alef Pastori | Barbeiro Visagista — Barbearia Los Manos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js-ready');</script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- BARRA DE PROGRESSO DE LEITURA -->
+  <div class="scroll-progress" aria-hidden="true">
+    <span class="scroll-progress-bar" id="scroll-progress-bar"></span>
+  </div>
+
+  <!-- NAVEGAÇÃO -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-content">
+      <a href="#" class="brand" aria-label="Alef Pastori Visagismo - Início">
+        ALEF PASTORI<span>.</span>
+      </a>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#especialista">Especialista</a>
+        <a href="#metodo">Método</a>
+        <a href="#portfolio">Resultados</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#localizacao">Localização</a>
+        <a href="#faq">Dúvidas</a>
+      </div>
+
+      <div class="nav-actions">
+        <button type="button" onclick="abrirAgendamento('Consultoria Visagista Completa')" class="nav-cta">
+          Agendar Horário
+        </button>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <div class="container mobile-menu-inner">
+        <a href="#especialista" class="mobile-link">O Especialista</a>
+        <a href="#metodo" class="mobile-link">Método Visagista</a>
+        <a href="#portfolio" class="mobile-link">Antes &amp; Depois</a>
+        <a href="#servicos" class="mobile-link">Serviços</a>
+        <a href="#localizacao" class="mobile-link">Localização &amp; Como Agendar</a>
+        <a href="#faq" class="mobile-link">Dúvidas Frequentes</a>
+        <button type="button" onclick="abrirAgendamento('Consultoria Visagista Completa')" class="btn-gold full">
+          Agendar na Barbearia Los Manos
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <header class="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Ambiente da barbearia de visagismo">
+      <div class="hero-overlay"></div>
+      <div class="hero-grid-accent" aria-hidden="true"></div>
+    </div>
+
+    <div class="container hero-container">
+      <div class="hero-text">
+        <div class="hero-location-pill hero-stagger" style="--stagger: 0;">
+          <span class="pill-pulse" aria-hidden="true"></span>
+          <span>Barbearia Los Manos • Shopping Mestre Álvaro (Piso L2)</span>
+        </div>
+
+        <h1 class="hero-stagger" style="--stagger: 1;">
+          A sua imagem comunica <em>antes</em> da sua primeira palavra.
+        </h1>
+        <p class="hero-sub hero-stagger" style="--stagger: 2;">
+          Consultoria visagista, corte e barba alinhados à geometria facial, ao temperamento e à sua rotina. Atendimento exclusivo com hora marcada na <strong>Barbearia Los Manos</strong>, em Serra - ES.
+        </p>
+
+        <div class="hero-actions hero-stagger" style="--stagger: 3;">
+          <button type="button" onclick="abrirAgendamento('Consultoria Visagista Completa')" class="btn-gold">
+            Agendar com Alef Pastori
+          </button>
+          <a href="#portfolio" class="btn-ghost">
+            <span>Ver Antes &amp; Depois</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+          </a>
+        </div>
+
+        <div class="trust-bar hero-stagger" style="--stagger: 4;">
+          <div class="trust-item">
+            <strong class="counter" data-target="500" data-prefix="+" data-suffix="">+500</strong>
+            <span>Atendimentos realizados</span>
+          </div>
+          <div class="divider"></div>
+          <div class="trust-item">
+            <strong class="counter" data-target="100" data-prefix="" data-suffix="%">100%</strong>
+            <span>Hora marcada via BestBarbers</span>
+          </div>
+          <div class="divider"></div>
+          <div class="trust-item">
+            <strong>Piso L2</strong>
+            <span>Shopping Mestre Álvaro</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual hero-stagger" style="--stagger: 2;">
+        <div class="hero-portrait-card">
+          <div class="hero-portrait-crop">
+            <img src="img/SaveGr.com_instagram_720p_hd.jpg" alt="Alef Pastori realizando atendimento visagista personalizado">
+          </div>
+          <div class="hero-portrait-caption">
+            <span class="portrait-dot" aria-hidden="true"></span>
+            <div>
+              <strong>Alef Pastori • Visagista</strong>
+              <span>@alefpastorioficial • Los Manos</span>
+            </div>
+            <a href="https://www.instagram.com/alefpastorioficial/" target="_blank" rel="noopener noreferrer" class="caption-ig" aria-label="Instagram de Alef Pastori">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#especialista" class="scroll-cue" aria-label="Rolar para saber mais">
+      <span class="scroll-cue-line"></span>
+    </a>
+  </header>
+
+  <!-- O ESPECIALISTA -->
+  <section class="section about" id="especialista">
+    <div class="container about-grid">
+      <div class="about-image reveal">
+        <div class="about-photo-wrap">
+          <img src="img/SaveGr.com_instagram_720p_hd (3).jpg" alt="Alef Pastori — Barbeiro Visagista certificado">
+        </div>
+        <div class="image-frame" aria-hidden="true"></div>
+        <div class="credential-badge">
+          <span class="credential-label">ESPECIALIZAÇÃO</span>
+          <strong>Imersão em Visagismo</strong>
+          <span>Certificação Juarez Leite • ES</span>
+        </div>
+      </div>
+
+      <div class="about-content reveal" style="--delay: 120ms;">
+        <p class="eyebrow">O ESPECIALISTA</p>
+        <h2>Alef Pastori</h2>
+        <p class="lead">
+          Visagismo aplicado à imagem masculina na <strong>Barbearia Los Manos</strong> para transmitir credibilidade, presença e coerência no dia a dia.
+        </p>
+        <p>
+          Em reuniões, apresentações e negociações, o visual ajuda a compor a impressão inicial. Em vez de repetir cortes genéricos, cada decisão considera o formato do rosto, a linha do maxilar e a postura que você quer projetar.
+        </p>
+        <p>
+          O objetivo é entregar um resultado elegante e funcional, pensado para manter o caimento durante as semanas e facilitar a finalização na sua rotina.
+        </p>
+
+        <ul class="pillars">
+          <li>
+            <span class="pillar-icon" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </span>
+            Leitura de proporções faciais e linhas de expressão
+          </li>
+          <li>
+            <span class="pillar-icon" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+            </span>
+            Alinhamento entre estilo visual e atuação profissional
+          </li>
+          <li>
+            <span class="pillar-icon" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+            </span>
+            Acabamento técnico com manutenção prática
+          </li>
+        </ul>
+
+        <div class="about-social-row">
+          <a href="https://www.instagram.com/alefpastorioficial/" target="_blank" rel="noopener noreferrer" class="ig-pill">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            <span>Acompanhar trabalhos no @alefpastorioficial</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- FORMAÇÃO E CREDENCIAIS -->
+    <div class="container credentials-strip reveal">
+      <div class="credentials-header">
+        <p class="eyebrow">FORMAÇÃO &amp; AUTORIDADE</p>
+        <h3>Qualificação contínua em Visagismo Masculino</h3>
+      </div>
+
+      <div class="credentials-grid">
+        <figure class="credential-card spotlight-card">
+          <div class="credential-thumb">
+            <img src="img/SaveGr.com_instagram_720p_hd (1).jpg" alt="Alef Pastori recebendo certificado de curso prático em Visagismo com Juarez Leite">
+          </div>
+          <figcaption>
+            <span class="cred-tag">MENTORIA PRESENCIAL</span>
+            <strong>Curso Prático com Juarez Leite</strong>
+            <p>Aplicação técnica de geometria facial, harmonia e leitura de temperamento.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="credential-card spotlight-card">
+          <div class="credential-thumb">
+            <img src="img/SaveGr.com_instagram_720p_hd (2).jpg" alt="Certificado Diamante da Imersão em Visagismo em Vitória-ES">
+          </div>
+          <figcaption>
+            <span class="cred-tag">CATEGORIA DIAMANTE</span>
+            <strong>Imersão em Visagismo • Vitória-ES</strong>
+            <p>Formação intensiva focada em precisão estética e consultoria de imagem.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="credential-card spotlight-card">
+          <div class="credential-thumb">
+            <img src="img/SaveGr.com_instagram_720p_hd (4).jpg" alt="Credencial Convidados Imersão Juarez Leite">
+          </div>
+          <figcaption>
+            <span class="cred-tag">ATUALIZAÇÃO EXECUTIVA</span>
+            <strong>Excelência &amp; Posicionamento</strong>
+            <p>Protocolo estruturado para entregar previsibilidade em cada atendimento.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- MÉTODO VISAGISTA + SELETOR INTERATIVO DE OBJETIVO -->
+  <section class="section method" id="metodo">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="eyebrow">METODOLOGIA</p>
+        <h2>Como Funciona o Atendimento</h2>
+        <p>Cada sessão segue uma sequência técnica para que o corte e a barba trabalhem a favor dos seus traços.</p>
+      </div>
+
+      <div class="method-grid">
+        <article class="method-step spotlight-card reveal" style="--delay: 0ms;">
+          <div class="step-num">01</div>
+          <h3>Diagnóstico Facial</h3>
+          <p>
+            Análise do formato craniano, terços do rosto, linha do maxilar, uso de óculos e objetivo profissional.
+          </p>
+        </article>
+
+        <article class="method-step spotlight-card reveal" style="--delay: 110ms;">
+          <div class="step-num">02</div>
+          <h3>Arquitetura Sob Medida</h3>
+          <p>
+            Equilíbrio estratégico de volumes nas laterais, topo e barba para projetar firmeza, leveza ou autoridade.
+          </p>
+        </article>
+
+        <article class="method-step spotlight-card reveal" style="--delay: 220ms;">
+          <div class="step-num">03</div>
+          <h3>Caimento &amp; Rotina</h3>
+          <p>
+            Acabamento pensado para crescer de forma harmônica e orientações simples de finalização em poucos minutos.
+          </p>
+        </article>
+      </div>
+
+      <!-- TEMPERINHO INTERATIVO: CONSULTOR DE OBJETIVO -->
+      <div class="visagism-finder spotlight-card reveal">
+        <div class="finder-header">
+          <div>
+            <p class="eyebrow">DIAGNÓSTICO RÁPIDO</p>
+            <h3>O que você deseja comunicar com sua imagem hoje?</h3>
+          </div>
+          <span class="finder-hint">Selecione um perfil para ver a recomendação</span>
+        </div>
+
+        <div class="finder-tabs" role="tablist" aria-label="Objetivos de imagem">
+          <button type="button" class="finder-tab active" role="tab" aria-selected="true" data-goal="autoridade">
+            Autoridade &amp; Liderança
+          </button>
+          <button type="button" class="finder-tab" role="tab" aria-selected="false" data-goal="naturalidade">
+            Presença Natural &amp; Moderna
+          </button>
+          <button type="button" class="finder-tab" role="tab" aria-selected="false" data-goal="mandibula">
+            Contorno &amp; Equilíbrio Facial
+          </button>
+        </div>
+
+        <div class="finder-result" id="finder-result">
+          <div class="finder-result-copy">
+            <span class="finder-badge" id="finder-badge">RECOMENDAÇÃO VISAGISTA</span>
+            <h4 id="finder-title">Linhas estruturadas e contraste limpo</h4>
+            <p id="finder-desc">
+              Redução estratégica de volume lateral combinada ao desenho definido da barba, reforçando firmeza na linha do maxilar e postura executiva sem perder naturalidade.
+            </p>
+          </div>
+          <div class="finder-result-action">
+            <span class="finder-service-label">Formato indicado:</span>
+            <strong id="finder-service">Consultoria Visagista Completa</strong>
+            <button type="button" class="btn-gold" id="finder-cta-btn">
+              Agendar Este Formato
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESTUDOS DE CASO -->
+  <section class="section portfolio" id="portfolio">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="eyebrow">PORTFÓLIO &amp; RESULTADOS REAIS</p>
+        <h2>Estudo de Caso</h2>
+        <p>Arraste o controle sobre a foto para comparar o antes e o depois do atendimento visagista.</p>
+      </div>
+
+      <div class="case-study spotlight-card reveal">
+        <div class="ba-wrapper" id="ba-slider">
+          <img src="img/SaveGr.com_instagram_720p_hd (6).jpg" alt="Resultado após atendimento visagista com barba e laterais alinhadas" class="ba-img ba-after-img">
+          <span class="label-tag after-tag">DEPOIS</span>
+
+          <div class="ba-before" id="ba-before">
+            <img src="img/SaveGr.com_instagram_720p_hd (5).jpg" alt="Visual antes do atendimento visagista" class="ba-img ba-before-img">
+            <span class="label-tag before-tag">ANTES</span>
+          </div>
+
+          <input type="range" min="0" max="100" value="50" class="ba-input" id="ba-range" aria-label="Comparar antes e depois">
+          <div class="ba-line" id="ba-line">
+            <div class="ba-button" aria-hidden="true">⇄</div>
+          </div>
+        </div>
+
+        <div class="case-details">
+          <div class="case-meta">
+            <span class="case-badge">ESTUDO DE CASO #01 • BARBEARIA LOS MANOS</span>
+            <h3>Definição de Contorno &amp; Harmonia com Óculos</h3>
+          </div>
+          <p>
+            <strong>Diagnóstico inicial:</strong> Volume excedente na região da nuca e têmporas, além de barba sem desenho definido, suavizando em excesso a linha da mandíbula.
+          </p>
+          <p>
+            <strong>Abordagem visagista:</strong> Limpeza precisa das linhas da barba para reforçar o ângulo do maxilar, conexão limpa na altura da haste dos óculos e redução lateral que alonga o perfil com naturalidade.
+          </p>
+
+          <ul class="case-highlights">
+            <li>Angulação da barba alinhada à mandíbula</li>
+            <li>Transição suave nas têmporas e nuca</li>
+            <li>Textura controlada no topo para rotina prática</li>
+          </ul>
+
+          <button type="button" onclick="abrirAgendamento('Consultoria Visagista Completa')" class="btn-outline-gold">
+            Quero Esse Nível de Alinhamento
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="section services" id="servicos">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="eyebrow">ATENDIMENTO COM HORA MARCADA</p>
+        <h2>Serviços &amp; Consultorias</h2>
+        <p>Escolha o formato ideal e agende diretamente pelo aplicativo oficial da Barbearia Los Manos.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-box premium spotlight-card reveal" style="--delay: 0ms;">
+          <div>
+            <div class="service-top">
+              <span class="tag-gold">MAIS COMPLETO</span>
+              <span class="time">1h 30min</span>
+            </div>
+            <h3>Consultoria Visagista Completa</h3>
+            <p class="service-desc">
+              Indicado para quem busca uma mudança de imagem ou uma leitura completa do rosto e da barba.
+            </p>
+            <ul class="service-list">
+              <li>Análise visagista de traços, proporções e estilo</li>
+              <li>Corte personalizado com acabamento executivo</li>
+              <li>Alinhamento e cuidado da barba</li>
+              <li>Orientações práticas para o dia a dia</li>
+            </ul>
+          </div>
+          <button type="button" onclick="abrirAgendamento('Consultoria Visagista Completa')" class="btn-gold full">
+            Agendar Consultoria
+          </button>
+        </div>
+
+        <div class="service-box spotlight-card reveal" style="--delay: 100ms;">
+          <div>
+            <div class="service-top">
+              <span class="tag-muted">CORTE SOB MEDIDA</span>
+              <span class="time">1h 00min</span>
+            </div>
+            <h3>Corte Visagista</h3>
+            <p class="service-desc">
+              Corte planejado conforme o caimento natural dos fios, a estrutura da cabeça e a imagem desejada.
+            </p>
+            <ul class="service-list">
+              <li>Avaliação de formato facial e caimento</li>
+              <li>Execução técnica em tesoura e máquina</li>
+              <li>Finalização alinhada à sua rotina</li>
+            </ul>
+          </div>
+          <button type="button" onclick="abrirAgendamento('Corte Visagista')" class="btn-outline-gold full">
+            Agendar Corte
+          </button>
+        </div>
+
+        <div class="service-box spotlight-card reveal" style="--delay: 200ms;">
+          <div>
+            <div class="service-top">
+              <span class="tag-muted">DESIGN &amp; PROPORÇÃO</span>
+              <span class="time">45min</span>
+            </div>
+            <h3>Visagismo de Barba</h3>
+            <p class="service-desc">
+              Desenho estratégico das linhas e do volume para equilibrar o terço inferior do rosto.
+            </p>
+            <ul class="service-list">
+              <li>Definição de linhas para valorizar o maxilar</li>
+              <li>Ritual de toalha quente e cuidado dos fios</li>
+              <li>Acabamento limpo e natural</li>
+            </ul>
+          </div>
+          <button type="button" onclick="abrirAgendamento('Visagismo de Barba')" class="btn-outline-gold full">
+            Agendar Barba
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO AGENDAR & LOCALIZAÇÃO -->
+  <section class="section location-section" id="localizacao">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="eyebrow">PASSO A PASSO &amp; ENDEREÇO</p>
+        <h2>Como Agendar e Onde Chegar</h2>
+        <p>Agendamento rápido e sem espera na Barbearia Los Manos, dentro do Shopping Mestre Álvaro.</p>
+      </div>
+
+      <!-- PASSO A PASSO INTUITIVO DE AGENDAMENTO -->
+      <div class="booking-steps-grid reveal">
+        <div class="booking-step-card">
+          <span class="b-step-num">1</span>
+          <div>
+            <h4>Acesse o App da Los Manos</h4>
+            <p>Clique em qualquer botão de agendamento para abrir a agenda oficial no BestBarbers.</p>
+          </div>
+        </div>
+        <div class="booking-step-card">
+          <span class="b-step-num">2</span>
+          <div>
+            <h4>Selecione Alef Pastori</h4>
+            <p>Escolha o serviço desejado e marque <strong>Alef Pastori</strong> como seu barbeiro visagista.</p>
+          </div>
+        </div>
+        <div class="booking-step-card">
+          <span class="b-step-num">3</span>
+          <div>
+            <h4>Escolha Dia e Horário</h4>
+            <p>Confirme sua reserva e chegue direto ao Piso L2 do Shopping Mestre Álvaro no horário marcado.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="location-grid reveal">
+        <div class="location-card spotlight-card">
+          <div class="location-badge">BARBEARIA LOS MANOS • UNIDADE MESTRE ÁLVARO</div>
+          <h3>Shopping Mestre Álvaro — Piso L2</h3>
+          <p class="location-address" id="studio-address">
+            Av. João Palácio, 300 — Piso L2<br>
+            Eurico Salles, Serra — ES, 29160-161
+          </p>
+
+          <div class="location-perks">
+            <span>Estacionamento no shopping</span>
+            <span>Ambiente climatizado</span>
+            <span>Seg a Sáb • 10h às 22h</span>
+          </div>
+
+          <div class="location-actions">
+            <button type="button" onclick="abrirAgendamento('Consultoria Visagista Completa')" class="btn-gold">
+              Agendar Horário Agora
+            </button>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Barbearia+Los+Manos+Shopping+Mestre+Alvaro+Serra+ES" target="_blank" rel="noopener noreferrer" class="btn-outline-gold">
+              Abrir no Google Maps
+            </a>
+            <button type="button" class="btn-copy-address" id="copy-address-btn">
+              Copiar Endereço
+            </button>
+          </div>
+        </div>
+
+        <div class="location-map-wrap">
+          <iframe
+            title="Mapa da Barbearia Los Manos no Shopping Mestre Álvaro, Serra - ES"
+            src="https://www.google.com/maps?q=Shopping+Mestre+Alvaro+Av.+Joao+Palacio+300+Serra+ES&amp;output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PERGUNTAS FREQUENTES -->
+  <section class="section faq" id="faq">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="eyebrow">DÚVIDAS FREQUENTES</p>
+        <h2>Antes de Agendar</h2>
+      </div>
+
+      <div class="faq-list reveal">
+        <details class="faq-item">
+          <summary>Qual a diferença entre o corte visagista e um corte tradicional?</summary>
+          <div class="faq-answer">
+            <p>
+              O corte tradicional costuma seguir padrões iguais para todos. No visagismo, o corte é decidido a partir da estrutura do rosto, do comportamento do cabelo, do uso de barba ou óculos e da mensagem que você quer transmitir.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Como faço para agendar diretamente com o Alef Pastori?</summary>
+          <div class="faq-answer">
+            <p>
+              Clique em <strong>Agendar Horário</strong> aqui no site para acessar o portal oficial da <strong>Barbearia Los Manos</strong> no BestBarbers. Lá, selecione o serviço desejado e escolha <strong>Alef Pastori</strong> na etapa de seleção do profissional.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>É fácil manter o corte no dia a dia?</summary>
+          <div class="faq-answer">
+            <p>
+              Sim. O corte é estruturado para acompanhar o crescimento e o caimento natural dos fios, evitando que perca o formato rapidamente entre um atendimento e outro — além de incluir orientações simples de finalização.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Onde fica a Barbearia Los Manos e tem estacionamento?</summary>
+          <div class="faq-answer">
+            <p>
+              O atendimento acontece na <strong>Barbearia Los Manos</strong>, localizada no <strong>Piso L2 do Shopping Mestre Álvaro</strong> (Av. João Palácio, 300 — Eurico Salles, Serra - ES), com toda a segurança e comodidade do estacionamento do shopping.
+            </p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAMADA FINAL & RODAPÉ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="cta-banner spotlight-card reveal">
+        <p class="eyebrow">BARBEARIA LOS MANOS • SHOPPING MESTRE ÁLVARO</p>
+        <h2>Pronto para alinhar sua imagem com propósito?</h2>
+        <p>
+          Garanta seu horário com Alef Pastori pelo aplicativo oficial BestBarbers — rápido, prático e sem tempo de espera.
+        </p>
+        <div class="cta-banner-actions">
+          <button type="button" onclick="abrirAgendamento('Consultoria Visagista Completa')" class="btn-gold">
+            Agendar na Los Manos (BestBarbers)
+          </button>
+          <a href="https://www.instagram.com/alefpastorioficial/" target="_blank" rel="noopener noreferrer" class="btn-ghost">
+            Ver @alefpastorioficial
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-info">
+          <strong>ALEF PASTORI | VISAGISMO</strong>
+          <p>Barbearia Los Manos • Shopping Mestre Álvaro, Piso L2 — Serra, ES</p>
+        </div>
+        <div class="footer-links">
+          <a href="https://www.instagram.com/alefpastorioficial/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://agendamentos.bestbarbers.app/barbershop/losmanossma" target="_blank" rel="noopener noreferrer">Agendar (BestBarbers)</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Barbearia+Los+Manos+Shopping+Mestre+Alvaro+Serra+ES" target="_blank" rel="noopener noreferrer">Google Maps</a>
+        </div>
+      </div>
+      <p class="copy">© 2026 Alef Pastori Visagismo • Barbearia Los Manos (Serra - ES). Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE DISCRETO APÓS SCROLL -->
+  <button type="button" class="floating-book-btn" id="floating-book-btn" onclick="abrirAgendamento('Consultoria Visagista Completa')" aria-label="Agendar horário com Alef Pastori">
+    <span class="floating-dot" aria-hidden="true"></span>
+    <span>Agendar • Los Manos</span>
+  </button>
+
+  <!-- MODAL DE AGENDAMENTO -->
+  <div class="booking-modal" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="booking-backdrop" id="booking-backdrop"></div>
+    <div class="booking-dialog">
+      <button type="button" class="booking-close" id="booking-close" aria-label="Fechar janela">&times;</button>
+      <p class="eyebrow">BARBEARIA LOS MANOS • BESTBARBERS</p>
+      <h3 id="modal-title">Agendar com Alef Pastori</h3>
+      <p class="booking-sub">Confirme o serviço desejado para ir direto à agenda da Barbearia Los Manos (Shopping Mestre Álvaro — Piso L2).</p>
+
+      <div class="booking-service-list" id="booking-service-list">
+        <button type="button" class="booking-option" data-service="Consultoria Visagista Completa">
+          <span><strong>Consultoria Visagista Completa</strong><small>Diagnóstico + Corte + Barba + Orientações</small></span>
+          <em>1h 30min</em>
+        </button>
+        <button type="button" class="booking-option" data-service="Corte Visagista">
+          <span><strong>Corte Visagista</strong><small>Avaliação de proporções e corte sob medida</small></span>
+          <em>1h 00min</em>
+        </button>
+        <button type="button" class="booking-option" data-service="Visagismo de Barba">
+          <span><strong>Visagismo de Barba</strong><small>Design do terço inferior e toalha quente</small></span>
+          <em>45min</em>
+        </button>
+      </div>
+
+      <div class="booking-tip-box">
+        <strong>Dica ao abrir o BestBarbers:</strong> selecione a unidade <em>Los Manos SMA</em> e escolha o profissional <strong>Alef Pastori</strong> para seu atendimento visagista.
+      </div>
+
+      <div class="booking-selected-info">
+        <span>Serviço escolhido:</span>
+        <strong id="booking-selected-label">Consultoria Visagista Completa</strong>
+      </div>
+
+      <button type="button" class="btn-gold full" id="booking-confirm-btn">
+        Abrir Agenda da Los Manos (BestBarbers) →
+      </button>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
